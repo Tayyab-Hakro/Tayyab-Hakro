@@ -16,29 +16,6 @@ I'm passionate about building full-stack web applications and continuously impro
 
 ---
 
-## 🛠️ Tech Stack
-
-### Frontend
-- HTML
-- CSS
-- JavaScript
-- React.js
-- Next.js
-- Material UI
-
-### Backend
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- REST API
-- JWT Authentication
-
-### Tools
-- Git
-- GitHub
-- Postman
-- VS Code
 
 ---
 
